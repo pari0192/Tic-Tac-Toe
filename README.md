@@ -60,12 +60,21 @@ python tictactoe.py
 
 ## Releases
 
-Download the latest version from the [GitHub Releases](https://github.com/pari0192/Tic-Tac-Toe/releases) page, or clone the repository directly:
+## Releases
 
-```bash
-git clone https://github.com/pari0192/Tic-Tac-Toe.git
-cd Tic-Tac-Toe
-```
+Download the pre-built executable for your operating system from the [GitHub Releases](https://github.com/pari0192/Tic-Tac-Toe/releases) page:
+
+- **Windows**: `TicTacToe-windows.exe` — double-click to run
+- **Linux**: `TicTacToe-linux` — make it executable and run:
+  ```bash
+  chmod +x TicTacToe-linux
+  ./TicTacToe-linux
+  ```
+- **macOS**: `TicTacToe-macos` — make it executable and run:
+  ```bash
+  chmod +x TicTacToe-macos
+  ./TicTacToe-macos
+  ```
 
 ## License
 
